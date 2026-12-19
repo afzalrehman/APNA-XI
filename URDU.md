@@ -23,6 +23,12 @@ Android 8 ya us se naye phone par APK install karein. Game khol kar **Offline pr
 - Penalty mein goal par nishana laga kar hold karein aur chhor dein. Keeper hon to jis taraf dive lagani hai wahan touch karein.
 - Goal ke baad celebration chunein. Match mein **Join voice** dabayein aur mic ki permission dein. **Team only** se sirf apni team ke saath baat karein.
 
+## Cutting aur skills
+
+3v3 ya 5v5 mein ball paas rakh kar **Skill** button use karein. Tap se stepover, left ya right swipe se us taraf cut, upar swipe se roulette aur neeche swipe se pullback hota hai. Left aur right aapke player ke rukh ke hisaab se hain.
+
+Defender paas aaye to pullback karein. Skill dobara likha aaye to khaali jagah ki taraf cut karein aur Shoot daba kar chhorein. Har move stamina leta hai. Dono teams pehle 1.5.0 install kar lein.
+
 ## Stadium ki awaaz
 
 Goal par shaiqeen ka shor sunai dega. Match mein logon wale icon par tap karein aur volume apni marzi se set karein. 0 par crowd band ho jayega. Doston ki voice chat chalti rahegi. Jab aap voice join karenge to crowd khud halka ho jayega.

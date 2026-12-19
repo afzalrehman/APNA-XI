@@ -34,6 +34,20 @@ For a single room, host a quick match and give friends the room code. When joini
 | Camera | Switch between close, pitch and wide views. |
 | Celebration | When your player scores, tap a move before play restarts. |
 
+### Skill moves in 3v3 and 5v5
+
+Keep the ball close and use **Skill** next to Tackle. Cuts follow the direction your footballer faces.
+
+| Gesture | Move | Keyboard |
+| --- | --- | --- |
+| Tap | Stepover | F |
+| Swipe left | Left cut | Q |
+| Swipe right | Right cut | E |
+| Swipe up | Roulette spin | R |
+| Swipe down | Pullback | X |
+
+Try a pullback as the defender approaches. When the Skill label returns, cut into space and release Shoot. Each move costs stamina. A defender can still intercept the ball. Update both teams to 1.5.0 before playing.
+
 ### Penalties and free kicks
 
 Challenge one opponent or practise against the CPU. Hold on the goal and release on your target. As keeper, touch the spot you want to cover and drag to adjust. Free kicks add curve. Five attempts each are followed by sudden death if the scores are level.

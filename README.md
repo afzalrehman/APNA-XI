@@ -6,7 +6,7 @@
   <p><a href="https://github.com/afzalrehman/APNA-XI/releases/latest/download/APNA-XI.apk"><strong>Download APK</strong></a> · <a href="#gameplay">Watch gameplay</a> · <a href="GUIDE.md">Player guide</a> · <a href="URDU.md">Roman Urdu</a> · <a href="https://github.com/afzalrehman/APNA-XI/releases/latest">Release notes</a></p>
 </div>
 
-[![APNA XI gameplay video, 28 seconds](docs/gameplay.jpg)](https://github.com/afzalrehman/APNA-XI/releases/latest/download/APNA-XI-Gameplay.mp4)
+[![APNA XI gameplay video, 23 seconds](docs/gameplay.jpg)](https://github.com/afzalrehman/APNA-XI/releases/latest/download/APNA-XI-Gameplay.mp4)
 
 ## First match
 
@@ -19,22 +19,22 @@ No PC is needed for Online teams. Guest matches work without Club registration. 
 
 ## Gameplay
 
-[**Play or download the full video · MP4, 28 seconds**](https://github.com/afzalrehman/APNA-XI/releases/latest/download/APNA-XI-Gameplay.mp4)
+[**Play or download the full video · MP4, 23 seconds**](https://github.com/afzalrehman/APNA-XI/releases/latest/download/APNA-XI-Gameplay.mp4)
 
-[![Penalty run-up, shot and goal celebration](docs/finish.gif)](https://github.com/afzalrehman/APNA-XI/releases/latest/download/APNA-XI-Gameplay.mp4)
+[![Stepover, left cut, goal and slide](docs/finish.gif)](https://github.com/afzalrehman/APNA-XI/releases/latest/download/APNA-XI-Gameplay.mp4)
 
 | Time | In the video |
 | --- | --- |
-| 0:00 | Pick a mode and start a 5v5 game |
-| 0:08 | Design a kit, browse seven venues and compare twelve balls |
-| 0:14 | Charge a 3v3 shot and face a keeper in a free kick |
-| 0:20 | Take a penalty and choose a celebration |
+| 0:00 | Stepover, left cut and knee slide |
+| 0:05 | Roulette and dance |
+| 0:10 | Pullback, stepover and fist pump |
+| 0:15 | Pullback, right cut and wings |
 
-Captured from the Android build’s offline game in a browser with simulated controls. The video includes edited captions, music and a mix of the stadium recordings from 1.4.1. [Audio credits](THIRD_PARTY_NOTICES.txt)
+Four separate 3v3 practice goals captured from the packaged Android game in a browser with simulated inputs. The replay runs at 80% speed with gesture captions, music and stadium audio. [Audio credits](THIRD_PARTY_NOTICES.txt)
 
 ## Inside the game
 
-**New in 1.4.2** · The jersey and shorts now stay at the waist during sprints, dives and goal celebrations. [View the updated player poses](docs/players.jpg).
+**New in 1.5.0** · Tap **Skill** for a stepover. Swipe left or right to cut, up to spin or down to pull back. Keep the ball close and save enough stamina for your finish. [Controls](GUIDE.md#skill-moves-in-3v3-and-5v5)
 
 | [![Futsal pitch](docs/match.jpg)](docs/match.jpg) | [![Kit studio](docs/studio.jpg)](docs/studio.jpg) |
 | --- | --- |
