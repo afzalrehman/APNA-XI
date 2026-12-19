@@ -1,4 +1,17 @@
-APNA XI • Android 1.4 Club
+APNA XI • Android 1.4.1
+
+Stadium recordings used in the game and gameplay preview
+
+Football Crowd - Goal Cheer - Southampton Vs Hull at Saint Mary's Stadium.wav
+by Quistard, https://freesound.org/people/Quistard/sounds/237679/
+Creative Commons Attribution 3.0 https://creativecommons.org/licenses/by/3.0/
+
+Football-crowd-Cheer+Jeers.wav
+by paulw2k, https://freesound.org/people/paulw2k/sounds/196463/
+Creative Commons Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
+
+Excerpts were trimmed, filtered, levelled, faded and converted to MP3.
+Playback rate and volume vary in game. The preview mixes excerpts with music.
 
 Head and limb geometry adapted from the MakeHuman base mesh. Copyright 2020 Data Collection AB. CC0 1.0. https://github.com/makehumancommunity/makehuman/blob/master/LICENSE.md
 

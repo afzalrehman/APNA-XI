@@ -38,6 +38,10 @@ For a single room, host a quick match and give friends the room code. When joini
 
 Challenge one opponent or practise against the CPU. Hold on the goal and release on your target. As keeper, touch the spot you want to cover and drag to adjust. Free kicks add curve. Five attempts each are followed by sudden death if the scores are level.
 
+### Stadium crowd
+
+Tap the people icon near the camera control during a match. In a duel it sits beside the exit button. Drag the slider to adjust the crowd from 0 to 100 percent. The game remembers this setting. At zero the crowd is silent and voice chat stays available. Joining voice automatically lowers stadium volume. The match clock keeps running while the panel is open.
+
 ### Voice
 
 Tap **Join voice** and grant microphone access only if you want to speak. **Mic** toggles outgoing audio. **Speaker** controls what you hear. **Team only** restricts voice to teammates. **All voice** allows communication with opponents who have also opted in. Leave the call to stop microphone capture.

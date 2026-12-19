@@ -30,7 +30,7 @@ No PC is needed for Online teams. Guest matches work without Club registration. 
 | 0:14 | Charge a 3v3 shot and face a keeper in a free kick |
 | 0:20 | Take a penalty and choose a celebration |
 
-Captured from the Android build’s offline game in a browser with simulated controls. The video includes edited captions and music.
+Captured from the Android build’s offline game in a browser with simulated controls. The video includes edited captions, music and a mix of the stadium recordings from 1.4.1. [Audio credits](THIRD_PARTY_NOTICES.txt)
 
 ## Inside the game
 
@@ -42,6 +42,7 @@ Captured from the Android build’s offline game in a browser with simulated con
 | [![Taking a penalty](docs/penalty.jpg)](docs/penalty.jpg) | [![Goal celebration](docs/goal.jpg)](docs/goal.jpg) |
 | **Duels** · Aim on the goal to shoot or dive. Five kicks per side, then sudden death. | **Celebrations** · After scoring, choose Wings, Fist, Slide or Dance. |
 
+- **Stadium sound** — Hear the stands react to goals and powerful shots. Tap the crowd icon to set the volume or mute it. The crowd gets quieter when you join voice.
 - **Voice chat** — Talk to the whole room or your team. Mute the microphone and speaker independently.
 - **Match rules** — Choose match time. Play through half-time, fouls, kick-ins, corners and goal clearances. Rules are simplified.
 - **Watch or referee** — Join a match by room code as a spectator or take the referee role before kickoff.

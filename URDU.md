@@ -23,6 +23,10 @@ Android 8 ya us se naye phone par APK install karein. Game khol kar **Offline pr
 - Penalty mein goal par nishana laga kar hold karein aur chhor dein. Keeper hon to jis taraf dive lagani hai wahan touch karein.
 - Goal ke baad celebration chunein. Match mein **Join voice** dabayein aur mic ki permission dein. **Team only** se sirf apni team ke saath baat karein.
 
+## Stadium ki awaaz
+
+Goal par shaiqeen ka shor sunai dega. Match mein logon wale icon par tap karein aur volume apni marzi se set karein. 0 par crowd band ho jayega. Doston ki voice chat chalti rahegi. Jab aap voice join karenge to crowd khud halka ho jayega.
+
 ## Connection ki madad
 
 **Network → Auto** se shuru karein. Pehle same Wi-Fi par check karein. Phir alag networks par try karein. Kuch mobile networks direct connection block karte hain. Agar relay available na ho to un par match ya voice connect nahi ho sakti.
