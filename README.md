@@ -34,6 +34,8 @@ Captured from the Android build’s offline game in a browser with simulated con
 
 ## Inside the game
 
+**New in 1.4.2** · The jersey and shorts now stay at the waist during sprints, dives and goal celebrations. [View the updated player poses](docs/players.jpg).
+
 | [![Futsal pitch](docs/match.jpg)](docs/match.jpg) | [![Kit studio](docs/studio.jpg)](docs/studio.jpg) |
 | --- | --- |
 | **Match day** · Pass, sprint, tackle and hold Shoot to build power. Switch cameras as the play moves. | **Kit studio** · Pick colours, patterns, boots and shirt numbers. Add a crest or a custom logo. |
