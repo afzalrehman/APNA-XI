@@ -1,0 +1,11 @@
+*
+!/.gitignore
+!/README.md
+!/GUIDE.md
+!/URDU.md
+!/SECURITY.md
+!/THIRD_PARTY_NOTICES.txt
+!/docs/
+!/docs/*.jpg
+!/docs/*.gif
+!/docs/crest.svg
